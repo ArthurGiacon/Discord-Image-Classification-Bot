@@ -1,0 +1,7 @@
+discord.py>=2.4,<3.0
+open_clip_torch>=2.30
+transformers>=4.30
+sentencepiece>=0.1.99
+Pillow>=10.3,<13.0
+numpy>=1.26,<3.0
+python-dotenv>=1.0,<2.0

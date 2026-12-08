@@ -1,0 +1,9 @@
+[project]
+name = "discord-image-classification-bot"
+version = "2.0.0"
+description = "Discord bot for multilingual zero-shot classification of animals, objects, food and scenes with OpenCLIP."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
